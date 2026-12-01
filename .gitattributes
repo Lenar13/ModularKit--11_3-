@@ -1,0 +1,20 @@
+# Normalise line endings for text, never touch binary assets.
+* text=auto
+
+# Unreal
+*.uasset binary
+*.umap   binary
+*.uproject text eol=lf
+*.ini    text
+
+# 3D / source art
+*.fbx    binary
+*.blend  binary
+
+# Images / docs
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.tga    binary
+*.psd    binary
+*.pdf    binary
